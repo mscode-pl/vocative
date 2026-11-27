@@ -1,0 +1,36 @@
+{
+    "name": "mscode-pl/vocative",
+    "description": "Address people by first name in their language: vocative case, gender and salutation. Starting with Polish.",
+    "keywords": ["vocative", "names", "first-name", "gender", "salutation", "i18n", "polish", "wolacz"],
+    "homepage": "https://github.com/mscode-pl/vocative",
+    "type": "library",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Mateusz Sikorski",
+            "email": "mateusz@mscode.pl"
+        }
+    ],
+    "require": {
+        "php": "^8.2",
+        "ext-mbstring": "*"
+    },
+    "require-dev": {
+        "pestphp/pest": "^2.0 || ^3.0 || ^4.0 || ^5.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "MSCode\\Vocative\\": "src/php/"
+        }
+    },
+    "scripts": {
+        "test": "pest"
+    },
+    "config": {
+        "sort-packages": true,
+        "allow-plugins": {
+            "pestphp/pest-plugin": true
+        }
+    },
+    "minimum-stability": "stable"
+}

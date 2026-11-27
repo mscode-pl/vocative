@@ -1,0 +1,2502 @@
+[
+  {
+    "name": "Anna",
+    "gender": "f",
+    "vocative": "Anno"
+  },
+  {
+    "name": "Piotr",
+    "gender": "m",
+    "vocative": "Piotrze"
+  },
+  {
+    "name": "Krzysztof",
+    "gender": "m",
+    "vocative": "Krzysztofie"
+  },
+  {
+    "name": "Katarzyna",
+    "gender": "f",
+    "vocative": "Katarzyno"
+  },
+  {
+    "name": "Małgorzata",
+    "gender": "f",
+    "vocative": "Małgorzato"
+  },
+  {
+    "name": "Maria",
+    "gender": "f",
+    "vocative": "Mario"
+  },
+  {
+    "name": "Agnieszka",
+    "gender": "f",
+    "vocative": "Agnieszko"
+  },
+  {
+    "name": "Tomasz",
+    "gender": "m",
+    "vocative": "Tomaszu"
+  },
+  {
+    "name": "Andrzej",
+    "gender": "m",
+    "vocative": "Andrzeju"
+  },
+  {
+    "name": "Paweł",
+    "gender": "m",
+    "vocative": "Pawle"
+  },
+  {
+    "name": "Michał",
+    "gender": "m",
+    "vocative": "Michale"
+  },
+  {
+    "name": "Ewa",
+    "gender": "f",
+    "vocative": "Ewo"
+  },
+  {
+    "name": "Barbara",
+    "gender": "f",
+    "vocative": "Barbaro"
+  },
+  {
+    "name": "Jan",
+    "gender": "m",
+    "vocative": "Janie"
+  },
+  {
+    "name": "Marcin",
+    "gender": "m",
+    "vocative": "Marcinie"
+  },
+  {
+    "name": "Magdalena",
+    "gender": "f",
+    "vocative": "Magdaleno"
+  },
+  {
+    "name": "Jakub",
+    "gender": "m",
+    "vocative": "Jakubie"
+  },
+  {
+    "name": "Elżbieta",
+    "gender": "f",
+    "vocative": "Elżbieto"
+  },
+  {
+    "name": "Joanna",
+    "gender": "f",
+    "vocative": "Joanno"
+  },
+  {
+    "name": "Adam",
+    "gender": "m",
+    "vocative": "Adamie"
+  },
+  {
+    "name": "Aleksandra",
+    "gender": "f",
+    "vocative": "Aleksandro"
+  },
+  {
+    "name": "Krystyna",
+    "gender": "f",
+    "vocative": "Krystyno"
+  },
+  {
+    "name": "Łukasz",
+    "gender": "m",
+    "vocative": "Łukaszu"
+  },
+  {
+    "name": "Mateusz",
+    "gender": "m",
+    "vocative": "Mateuszu"
+  },
+  {
+    "name": "Monika",
+    "gender": "f",
+    "vocative": "Moniko"
+  },
+  {
+    "name": "Grzegorz",
+    "gender": "m",
+    "vocative": "Grzegorzu"
+  },
+  {
+    "name": "Marek",
+    "gender": "m",
+    "vocative": "Marku"
+  },
+  {
+    "name": "Zofia",
+    "gender": "f",
+    "vocative": "Zofio"
+  },
+  {
+    "name": "Stanisław",
+    "gender": "m",
+    "vocative": "Stanisławie"
+  },
+  {
+    "name": "Wojciech",
+    "gender": "m",
+    "vocative": "Wojciechu"
+  },
+  {
+    "name": "Natalia",
+    "gender": "f",
+    "vocative": "Natalio"
+  },
+  {
+    "name": "Julia",
+    "gender": "f",
+    "vocative": "Julio"
+  },
+  {
+    "name": "Teresa",
+    "gender": "f",
+    "vocative": "Tereso"
+  },
+  {
+    "name": "Karolina",
+    "gender": "f",
+    "vocative": "Karolino"
+  },
+  {
+    "name": "Marta",
+    "gender": "f",
+    "vocative": "Marto"
+  },
+  {
+    "name": "Danuta",
+    "gender": "f",
+    "vocative": "Danuto"
+  },
+  {
+    "name": "Mariusz",
+    "gender": "m",
+    "vocative": "Mariuszu"
+  },
+  {
+    "name": "Dariusz",
+    "gender": "m",
+    "vocative": "Dariuszu"
+  },
+  {
+    "name": "Beata",
+    "gender": "f",
+    "vocative": "Beato"
+  },
+  {
+    "name": "Maciej",
+    "gender": "m",
+    "vocative": "Macieju"
+  },
+  {
+    "name": "Dorota",
+    "gender": "f",
+    "vocative": "Doroto"
+  },
+  {
+    "name": "Rafał",
+    "gender": "m",
+    "vocative": "Rafale"
+  },
+  {
+    "name": "Robert",
+    "gender": "m",
+    "vocative": "Robercie"
+  },
+  {
+    "name": "Alicja",
+    "gender": "f",
+    "vocative": "Alicjo"
+  },
+  {
+    "name": "Kamil",
+    "gender": "m",
+    "vocative": "Kamilu"
+  },
+  {
+    "name": "Zbigniew",
+    "gender": "m",
+    "vocative": "Zbigniewie"
+  },
+  {
+    "name": "Szymon",
+    "gender": "m",
+    "vocative": "Szymonie"
+  },
+  {
+    "name": "Dawid",
+    "gender": "m",
+    "vocative": "Dawidzie"
+  },
+  {
+    "name": "Jolanta",
+    "gender": "f",
+    "vocative": "Jolanto"
+  },
+  {
+    "name": "Kacper",
+    "gender": "m",
+    "vocative": "Kacprze"
+  },
+  {
+    "name": "Hanna",
+    "gender": "f",
+    "vocative": "Hanno"
+  },
+  {
+    "name": "Zuzanna",
+    "gender": "f",
+    "vocative": "Zuzanno"
+  },
+  {
+    "name": "Iwona",
+    "gender": "f",
+    "vocative": "Iwono"
+  },
+  {
+    "name": "Jacek",
+    "gender": "m",
+    "vocative": "Jacku"
+  },
+  {
+    "name": "Halina",
+    "gender": "f",
+    "vocative": "Halino"
+  },
+  {
+    "name": "Paulina",
+    "gender": "f",
+    "vocative": "Paulino"
+  },
+  {
+    "name": "Grażyna",
+    "gender": "f",
+    "vocative": "Grażyno"
+  },
+  {
+    "name": "Jerzy",
+    "gender": "m",
+    "vocative": "Jerzy"
+  },
+  {
+    "name": "Jadwiga",
+    "gender": "f",
+    "vocative": "Jadwigo"
+  },
+  {
+    "name": "Justyna",
+    "gender": "f",
+    "vocative": "Justyno"
+  },
+  {
+    "name": "Wiktoria",
+    "gender": "f",
+    "vocative": "Wiktorio"
+  },
+  {
+    "name": "Bartosz",
+    "gender": "m",
+    "vocative": "Bartoszu"
+  },
+  {
+    "name": "Janina",
+    "gender": "f",
+    "vocative": "Janino"
+  },
+  {
+    "name": "Artur",
+    "gender": "m",
+    "vocative": "Arturze"
+  },
+  {
+    "name": "Irena",
+    "gender": "f",
+    "vocative": "Ireno"
+  },
+  {
+    "name": "Bożena",
+    "gender": "f",
+    "vocative": "Bożeno"
+  },
+  {
+    "name": "Ryszard",
+    "gender": "m",
+    "vocative": "Ryszardzie"
+  },
+  {
+    "name": "Maja",
+    "gender": "f",
+    "vocative": "Majo"
+  },
+  {
+    "name": "Józef",
+    "gender": "m",
+    "vocative": "Józefie"
+  },
+  {
+    "name": "Jarosław",
+    "gender": "m",
+    "vocative": "Jarosławie"
+  },
+  {
+    "name": "Tadeusz",
+    "gender": "m",
+    "vocative": "Tadeuszu"
+  },
+  {
+    "name": "Sebastian",
+    "gender": "m",
+    "vocative": "Sebastianie"
+  },
+  {
+    "name": "Renata",
+    "gender": "f",
+    "vocative": "Renato"
+  },
+  {
+    "name": "Agata",
+    "gender": "f",
+    "vocative": "Agato"
+  },
+  {
+    "name": "Damian",
+    "gender": "m",
+    "vocative": "Damianie"
+  },
+  {
+    "name": "Sylwia",
+    "gender": "f",
+    "vocative": "Sylwio"
+  },
+  {
+    "name": "Sławomir",
+    "gender": "m",
+    "vocative": "Sławomirze"
+  },
+  {
+    "name": "Patryk",
+    "gender": "m",
+    "vocative": "Patryku"
+  },
+  {
+    "name": "Urszula",
+    "gender": "f",
+    "vocative": "Urszulo"
+  },
+  {
+    "name": "Antoni",
+    "gender": "m",
+    "vocative": "Antoni"
+  },
+  {
+    "name": "Filip",
+    "gender": "m",
+    "vocative": "Filipie"
+  },
+  {
+    "name": "Roman",
+    "gender": "m",
+    "vocative": "Romanie"
+  },
+  {
+    "name": "Mirosław",
+    "gender": "m",
+    "vocative": "Mirosławie"
+  },
+  {
+    "name": "Janusz",
+    "gender": "m",
+    "vocative": "Januszu"
+  },
+  {
+    "name": "Daniel",
+    "gender": "m",
+    "vocative": "Danielu"
+  },
+  {
+    "name": "Patrycja",
+    "gender": "f",
+    "vocative": "Patrycjo"
+  },
+  {
+    "name": "Oliwia",
+    "gender": "f",
+    "vocative": "Oliwio"
+  },
+  {
+    "name": "Karol",
+    "gender": "m",
+    "vocative": "Karolu"
+  },
+  {
+    "name": "Emilia",
+    "gender": "f",
+    "vocative": "Emilio"
+  },
+  {
+    "name": "Przemysław",
+    "gender": "m",
+    "vocative": "Przemysławie"
+  },
+  {
+    "name": "Aleksander",
+    "gender": "m",
+    "vocative": "Aleksandrze"
+  },
+  {
+    "name": "Izabela",
+    "gender": "f",
+    "vocative": "Izabelo"
+  },
+  {
+    "name": "Helena",
+    "gender": "f",
+    "vocative": "Heleno"
+  },
+  {
+    "name": "Weronika",
+    "gender": "f",
+    "vocative": "Weroniko"
+  },
+  {
+    "name": "Aneta",
+    "gender": "f",
+    "vocative": "Aneto"
+  },
+  {
+    "name": "Henryk",
+    "gender": "m",
+    "vocative": "Henryku"
+  },
+  {
+    "name": "Adrian",
+    "gender": "m",
+    "vocative": "Adrianie"
+  },
+  {
+    "name": "Ewelina",
+    "gender": "f",
+    "vocative": "Ewelino"
+  },
+  {
+    "name": "Martyna",
+    "gender": "f",
+    "vocative": "Martyno"
+  },
+  {
+    "name": "Mikołaj",
+    "gender": "m",
+    "vocative": "Mikołaju"
+  },
+  {
+    "name": "Franciszek",
+    "gender": "m",
+    "vocative": "Franciszku"
+  },
+  {
+    "name": "Klaudia",
+    "gender": "f",
+    "vocative": "Klaudio"
+  },
+  {
+    "name": "Gabriela",
+    "gender": "f",
+    "vocative": "Gabrielo"
+  },
+  {
+    "name": "Dominik",
+    "gender": "m",
+    "vocative": "Dominiku"
+  },
+  {
+    "name": "Lena",
+    "gender": "f",
+    "vocative": "Leno"
+  },
+  {
+    "name": "Kazimierz",
+    "gender": "m",
+    "vocative": "Kazimierzu"
+  },
+  {
+    "name": "Arkadiusz",
+    "gender": "m",
+    "vocative": "Arkadiuszu"
+  },
+  {
+    "name": "Wiesław",
+    "gender": "m",
+    "vocative": "Wiesławie"
+  },
+  {
+    "name": "Amelia",
+    "gender": "f",
+    "vocative": "Amelio"
+  },
+  {
+    "name": "Marzena",
+    "gender": "f",
+    "vocative": "Marzeno"
+  },
+  {
+    "name": "Bartłomiej",
+    "gender": "m",
+    "vocative": "Bartłomieju"
+  },
+  {
+    "name": "Dominika",
+    "gender": "f",
+    "vocative": "Dominiko"
+  },
+  {
+    "name": "Kinga",
+    "gender": "f",
+    "vocative": "Kingo"
+  },
+  {
+    "name": "Marian",
+    "gender": "m",
+    "vocative": "Marianie"
+  },
+  {
+    "name": "Wiktor",
+    "gender": "m",
+    "vocative": "Wiktorze"
+  },
+  {
+    "name": "Edyta",
+    "gender": "f",
+    "vocative": "Edyto"
+  },
+  {
+    "name": "Kamila",
+    "gender": "f",
+    "vocative": "Kamilo"
+  },
+  {
+    "name": "Krystian",
+    "gender": "m",
+    "vocative": "Krystianie"
+  },
+  {
+    "name": "Leszek",
+    "gender": "m",
+    "vocative": "Leszku"
+  },
+  {
+    "name": "Marianna",
+    "gender": "f",
+    "vocative": "Marianno"
+  },
+  {
+    "name": "Alina",
+    "gender": "f",
+    "vocative": "Alino"
+  },
+  {
+    "name": "Radosław",
+    "gender": "m",
+    "vocative": "Radosławie"
+  },
+  {
+    "name": "Waldemar",
+    "gender": "m",
+    "vocative": "Waldemarze"
+  },
+  {
+    "name": "Wiesława",
+    "gender": "f",
+    "vocative": "Wiesławo"
+  },
+  {
+    "name": "Stanisława",
+    "gender": "f",
+    "vocative": "Stanisławo"
+  },
+  {
+    "name": "Igor",
+    "gender": "m",
+    "vocative": "Igorze"
+  },
+  {
+    "name": "Hubert",
+    "gender": "m",
+    "vocative": "Hubercie"
+  },
+  {
+    "name": "Bogdan",
+    "gender": "m",
+    "vocative": "Bogdanie"
+  },
+  {
+    "name": "Konrad",
+    "gender": "m",
+    "vocative": "Konradzie"
+  },
+  {
+    "name": "Daria",
+    "gender": "f",
+    "vocative": "Dario"
+  },
+  {
+    "name": "Wanda",
+    "gender": "f",
+    "vocative": "Wando"
+  },
+  {
+    "name": "Zdzisław",
+    "gender": "m",
+    "vocative": "Zdzisławie"
+  },
+  {
+    "name": "Olena",
+    "gender": "f",
+    "vocative": "Oleno"
+  },
+  {
+    "name": "Marcel",
+    "gender": "m",
+    "vocative": "Marcelu"
+  },
+  {
+    "name": "Laura",
+    "gender": "f",
+    "vocative": "Lauro"
+  },
+  {
+    "name": "Lidia",
+    "gender": "f",
+    "vocative": "Lidio"
+  },
+  {
+    "name": "Mariola",
+    "gender": "f",
+    "vocative": "Mariolu"
+  },
+  {
+    "name": "Oskar",
+    "gender": "m",
+    "vocative": "Oskarze"
+  },
+  {
+    "name": "Milena",
+    "gender": "f",
+    "vocative": "Mileno"
+  },
+  {
+    "name": "Lucyna",
+    "gender": "f",
+    "vocative": "Lucyno"
+  },
+  {
+    "name": "Nikodem",
+    "gender": "m",
+    "vocative": "Nikodemie"
+  },
+  {
+    "name": "Maksymilian",
+    "gender": "m",
+    "vocative": "Maksymilianie"
+  },
+  {
+    "name": "Antonina",
+    "gender": "f",
+    "vocative": "Antonino"
+  },
+  {
+    "name": "Edward",
+    "gender": "m",
+    "vocative": "Edwardzie"
+  },
+  {
+    "name": "Wioletta",
+    "gender": "f",
+    "vocative": "Wioletto"
+  },
+  {
+    "name": "Mieczysław",
+    "gender": "m",
+    "vocative": "Mieczysławie"
+  },
+  {
+    "name": "Leon",
+    "gender": "m",
+    "vocative": "Leonie"
+  },
+  {
+    "name": "Miłosz",
+    "gender": "m",
+    "vocative": "Miłoszu"
+  },
+  {
+    "name": "Mirosława",
+    "gender": "f",
+    "vocative": "Mirosławo"
+  },
+  {
+    "name": "Oksana",
+    "gender": "f",
+    "vocative": "Oksano"
+  },
+  {
+    "name": "Angelika",
+    "gender": "f",
+    "vocative": "Angeliko"
+  },
+  {
+    "name": "Władysław",
+    "gender": "m",
+    "vocative": "Władysławie"
+  },
+  {
+    "name": "Oliwier",
+    "gender": "m",
+    "vocative": "Oliwierze"
+  },
+  {
+    "name": "Olga",
+    "gender": "f",
+    "vocative": "Olgo"
+  },
+  {
+    "name": "Michalina",
+    "gender": "f",
+    "vocative": "Michalino"
+  },
+  {
+    "name": "Ivan",
+    "gender": "m",
+    "vocative": "Ivanie"
+  },
+  {
+    "name": "Czesław",
+    "gender": "m",
+    "vocative": "Czesławie"
+  },
+  {
+    "name": "Ireneusz",
+    "gender": "m",
+    "vocative": "Ireneuszu"
+  },
+  {
+    "name": "Bogusław",
+    "gender": "m",
+    "vocative": "Bogusławie"
+  },
+  {
+    "name": "Maksym",
+    "gender": "m",
+    "vocative": "Maksymie"
+  },
+  {
+    "name": "Nadia",
+    "gender": "f",
+    "vocative": "Nadio"
+  },
+  {
+    "name": "Eugeniusz",
+    "gender": "m",
+    "vocative": "Eugeniuszu"
+  },
+  {
+    "name": "Ilona",
+    "gender": "f",
+    "vocative": "Ilono"
+  },
+  {
+    "name": "Sandra",
+    "gender": "f",
+    "vocative": "Sandro"
+  },
+  {
+    "name": "Witold",
+    "gender": "m",
+    "vocative": "Witoldzie"
+  },
+  {
+    "name": "Kornelia",
+    "gender": "f",
+    "vocative": "Kornelio"
+  },
+  {
+    "name": "Pola",
+    "gender": "f",
+    "vocative": "Polu"
+  },
+  {
+    "name": "Alan",
+    "gender": "m",
+    "vocative": "Alanie"
+  },
+  {
+    "name": "Bogumiła",
+    "gender": "f",
+    "vocative": "Bogumiło"
+  },
+  {
+    "name": "Ignacy",
+    "gender": "m",
+    "vocative": "Ignacy"
+  },
+  {
+    "name": "Liliana",
+    "gender": "f",
+    "vocative": "Liliano"
+  },
+  {
+    "name": "Sylwester",
+    "gender": "m",
+    "vocative": "Sylwestrze"
+  },
+  {
+    "name": "Stefan",
+    "gender": "m",
+    "vocative": "Stefanie"
+  },
+  {
+    "name": "Iga",
+    "gender": "f",
+    "vocative": "Igo"
+  },
+  {
+    "name": "Łucja",
+    "gender": "f",
+    "vocative": "Łucjo"
+  },
+  {
+    "name": "Nina",
+    "gender": "f",
+    "vocative": "Nino"
+  },
+  {
+    "name": "Marcelina",
+    "gender": "f",
+    "vocative": "Marcelino"
+  },
+  {
+    "name": "Kazimiera",
+    "gender": "f",
+    "vocative": "Kazimiero"
+  },
+  {
+    "name": "Marlena",
+    "gender": "f",
+    "vocative": "Marleno"
+  },
+  {
+    "name": "Cezary",
+    "gender": "m",
+    "vocative": "Cezary"
+  },
+  {
+    "name": "Gabriel",
+    "gender": "m",
+    "vocative": "Gabrielu"
+  },
+  {
+    "name": "Zygmunt",
+    "gender": "m",
+    "vocative": "Zygmuncie"
+  },
+  {
+    "name": "Anita",
+    "gender": "f",
+    "vocative": "Anito"
+  },
+  {
+    "name": "Bogusława",
+    "gender": "f",
+    "vocative": "Bogusławo"
+  },
+  {
+    "name": "Sabina",
+    "gender": "f",
+    "vocative": "Sabino"
+  },
+  {
+    "name": "Jagoda",
+    "gender": "f",
+    "vocative": "Jagodo"
+  },
+  {
+    "name": "Julian",
+    "gender": "m",
+    "vocative": "Julianie"
+  },
+  {
+    "name": "Tymon",
+    "gender": "m",
+    "vocative": "Tymonie"
+  },
+  {
+    "name": "Genowefa",
+    "gender": "f",
+    "vocative": "Genowefo"
+  },
+  {
+    "name": "Włodzimierz",
+    "gender": "m",
+    "vocative": "Włodzimierzu"
+  },
+  {
+    "name": "Henryka",
+    "gender": "f",
+    "vocative": "Henryko"
+  },
+  {
+    "name": "Tymoteusz",
+    "gender": "m",
+    "vocative": "Tymoteuszu"
+  },
+  {
+    "name": "Regina",
+    "gender": "f",
+    "vocative": "Regino"
+  },
+  {
+    "name": "Józefa",
+    "gender": "f",
+    "vocative": "Józefo"
+  },
+  {
+    "name": "Stefania",
+    "gender": "f",
+    "vocative": "Stefanio"
+  },
+  {
+    "name": "Norbert",
+    "gender": "m",
+    "vocative": "Norbercie"
+  },
+  {
+    "name": "Aniela",
+    "gender": "f",
+    "vocative": "Anielo"
+  },
+  {
+    "name": "Zenon",
+    "gender": "m",
+    "vocative": "Zenonie"
+  },
+  {
+    "name": "Diana",
+    "gender": "f",
+    "vocative": "Diano"
+  },
+  {
+    "name": "Karina",
+    "gender": "f",
+    "vocative": "Karino"
+  },
+  {
+    "name": "Fabian",
+    "gender": "m",
+    "vocative": "Fabianie"
+  },
+  {
+    "name": "Adrianna",
+    "gender": "f",
+    "vocative": "Adrianno"
+  },
+  {
+    "name": "Czesława",
+    "gender": "f",
+    "vocative": "Czesławo"
+  },
+  {
+    "name": "Sara",
+    "gender": "f",
+    "vocative": "Saro"
+  },
+  {
+    "name": "Wioleta",
+    "gender": "f",
+    "vocative": "Wioleto"
+  },
+  {
+    "name": "Błażej",
+    "gender": "m",
+    "vocative": "Błażeju"
+  },
+  {
+    "name": "Klara",
+    "gender": "f",
+    "vocative": "Klaro"
+  },
+  {
+    "name": "Władysława",
+    "gender": "f",
+    "vocative": "Władysławo"
+  },
+  {
+    "name": "Roksana",
+    "gender": "f",
+    "vocative": "Roksano"
+  },
+  {
+    "name": "Bohdan",
+    "gender": "m",
+    "vocative": "Bohdanie"
+  },
+  {
+    "name": "Maryna",
+    "gender": "f",
+    "vocative": "Maryno"
+  },
+  {
+    "name": "Dagmara",
+    "gender": "f",
+    "vocative": "Dagmaro"
+  },
+  {
+    "name": "Viktor",
+    "gender": "m",
+    "vocative": "Viktorze"
+  },
+  {
+    "name": "Malwina",
+    "gender": "f",
+    "vocative": "Malwino"
+  },
+  {
+    "name": "Eryk",
+    "gender": "m",
+    "vocative": "Eryku"
+  },
+  {
+    "name": "Emil",
+    "gender": "m",
+    "vocative": "Emilu"
+  },
+  {
+    "name": "Eliza",
+    "gender": "f",
+    "vocative": "Elizo"
+  },
+  {
+    "name": "Blanka",
+    "gender": "f",
+    "vocative": "Blanko"
+  },
+  {
+    "name": "Kaja",
+    "gender": "f",
+    "vocative": "Kajo"
+  },
+  {
+    "name": "Róża",
+    "gender": "f",
+    "vocative": "Różo"
+  },
+  {
+    "name": "Żaneta",
+    "gender": "f",
+    "vocative": "Żaneto"
+  },
+  {
+    "name": "Anastazja",
+    "gender": "f",
+    "vocative": "Anastazjo"
+  },
+  {
+    "name": "Natan",
+    "gender": "m",
+    "vocative": "Natanie"
+  },
+  {
+    "name": "Cecylia",
+    "gender": "f",
+    "vocative": "Cecylio"
+  },
+  {
+    "name": "Zdzisława",
+    "gender": "f",
+    "vocative": "Zdzisławo"
+  },
+  {
+    "name": "Rozalia",
+    "gender": "f",
+    "vocative": "Rozalio"
+  },
+  {
+    "name": "Lilianna",
+    "gender": "f",
+    "vocative": "Lilianno"
+  },
+  {
+    "name": "Ksawery",
+    "gender": "m",
+    "vocative": "Ksawery"
+  },
+  {
+    "name": "Bernadeta",
+    "gender": "f",
+    "vocative": "Bernadeto"
+  },
+  {
+    "name": "Julita",
+    "gender": "f",
+    "vocative": "Julito"
+  },
+  {
+    "name": "Borys",
+    "gender": "m",
+    "vocative": "Borysie"
+  },
+  {
+    "name": "Lech",
+    "gender": "m",
+    "vocative": "Lechu"
+  },
+  {
+    "name": "Leokadia",
+    "gender": "f",
+    "vocative": "Leokadio"
+  },
+  {
+    "name": "Violetta",
+    "gender": "f",
+    "vocative": "Violetto"
+  },
+  {
+    "name": "Aldona",
+    "gender": "f",
+    "vocative": "Aldono"
+  },
+  {
+    "name": "Olaf",
+    "gender": "m",
+    "vocative": "Olafie"
+  },
+  {
+    "name": "Wacław",
+    "gender": "m",
+    "vocative": "Wacławie"
+  },
+  {
+    "name": "Bronisław",
+    "gender": "m",
+    "vocative": "Bronisławie"
+  },
+  {
+    "name": "Remigiusz",
+    "gender": "m",
+    "vocative": "Remigiuszu"
+  },
+  {
+    "name": "Matylda",
+    "gender": "f",
+    "vocative": "Matyldo"
+  },
+  {
+    "name": "Kajetan",
+    "gender": "m",
+    "vocative": "Kajetanie"
+  },
+  {
+    "name": "Eugenia",
+    "gender": "f",
+    "vocative": "Eugenio"
+  },
+  {
+    "name": "Bronisława",
+    "gender": "f",
+    "vocative": "Bronisławo"
+  },
+  {
+    "name": "Bruno",
+    "gender": "m",
+    "vocative": "Bruno"
+  },
+  {
+    "name": "Magda",
+    "gender": "f",
+    "vocative": "Magdo"
+  },
+  {
+    "name": "Daniela",
+    "gender": "f",
+    "vocative": "Danielo"
+  },
+  {
+    "name": "Larysa",
+    "gender": "f",
+    "vocative": "Laryso"
+  },
+  {
+    "name": "Kuba",
+    "gender": "m",
+    "vocative": "Kubo"
+  },
+  {
+    "name": "Aurelia",
+    "gender": "f",
+    "vocative": "Aurelio"
+  },
+  {
+    "name": "Celina",
+    "gender": "f",
+    "vocative": "Celino"
+  },
+  {
+    "name": "Bernard",
+    "gender": "m",
+    "vocative": "Bernardzie"
+  },
+  {
+    "name": "Bolesław",
+    "gender": "m",
+    "vocative": "Bolesławie"
+  },
+  {
+    "name": "Adriana",
+    "gender": "f",
+    "vocative": "Adriano"
+  },
+  {
+    "name": "Paula",
+    "gender": "f",
+    "vocative": "Paulo"
+  },
+  {
+    "name": "Anton",
+    "gender": "m",
+    "vocative": "Antonie"
+  },
+  {
+    "name": "Tobiasz",
+    "gender": "m",
+    "vocative": "Tobiaszu"
+  },
+  {
+    "name": "David",
+    "gender": "m",
+    "vocative": "Davidzie"
+  },
+  {
+    "name": "Honorata",
+    "gender": "f",
+    "vocative": "Honorato"
+  },
+  {
+    "name": "Albert",
+    "gender": "m",
+    "vocative": "Albercie"
+  },
+  {
+    "name": "Kalina",
+    "gender": "f",
+    "vocative": "Kalino"
+  },
+  {
+    "name": "Nazar",
+    "gender": "m",
+    "vocative": "Nazarze"
+  },
+  {
+    "name": "Alexander",
+    "gender": "m",
+    "vocative": "Alexandrze"
+  },
+  {
+    "name": "Olivia",
+    "gender": "f",
+    "vocative": "Olivio"
+  },
+  {
+    "name": "Izabella",
+    "gender": "f",
+    "vocative": "Izabello"
+  },
+  {
+    "name": "Gracjan",
+    "gender": "m",
+    "vocative": "Gracjanie"
+  },
+  {
+    "name": "Lucjan",
+    "gender": "m",
+    "vocative": "Lucjanie"
+  },
+  {
+    "name": "Brygida",
+    "gender": "f",
+    "vocative": "Brygido"
+  },
+  {
+    "name": "Seweryn",
+    "gender": "m",
+    "vocative": "Sewerynie"
+  },
+  {
+    "name": "Marika",
+    "gender": "f",
+    "vocative": "Mariko"
+  },
+  {
+    "name": "Edmund",
+    "gender": "m",
+    "vocative": "Edmundzie"
+  },
+  {
+    "name": "Tamara",
+    "gender": "f",
+    "vocative": "Tamaro"
+  },
+  {
+    "name": "Kornel",
+    "gender": "m",
+    "vocative": "Kornelu"
+  },
+  {
+    "name": "Sonia",
+    "gender": "f",
+    "vocative": "Soniu"
+  },
+  {
+    "name": "Romuald",
+    "gender": "m",
+    "vocative": "Romualdzie"
+  },
+  {
+    "name": "Olivier",
+    "gender": "m",
+    "vocative": "Olivierze"
+  },
+  {
+    "name": "Szczepan",
+    "gender": "m",
+    "vocative": "Szczepanie"
+  },
+  {
+    "name": "Elwira",
+    "gender": "f",
+    "vocative": "Elwiro"
+  },
+  {
+    "name": "Mark",
+    "gender": "m",
+    "vocative": "Marku"
+  },
+  {
+    "name": "Taras",
+    "gender": "m",
+    "vocative": "Tarasie"
+  },
+  {
+    "name": "Marzanna",
+    "gender": "f",
+    "vocative": "Marzanno"
+  },
+  {
+    "name": "Andżelika",
+    "gender": "f",
+    "vocative": "Andżeliko"
+  },
+  {
+    "name": "Bożenna",
+    "gender": "f",
+    "vocative": "Bożenno"
+  },
+  {
+    "name": "Mieczysława",
+    "gender": "f",
+    "vocative": "Mieczysławo"
+  },
+  {
+    "name": "Luiza",
+    "gender": "f",
+    "vocative": "Luizo"
+  },
+  {
+    "name": "Tatiana",
+    "gender": "f",
+    "vocative": "Tatiano"
+  },
+  {
+    "name": "Ernest",
+    "gender": "m",
+    "vocative": "Erneście"
+  },
+  {
+    "name": "Victoria",
+    "gender": "f",
+    "vocative": "Victorio"
+  },
+  {
+    "name": "Gertruda",
+    "gender": "f",
+    "vocative": "Gertrudo"
+  },
+  {
+    "name": "Arleta",
+    "gender": "f",
+    "vocative": "Arleto"
+  },
+  {
+    "name": "Liwia",
+    "gender": "f",
+    "vocative": "Liwio"
+  },
+  {
+    "name": "Joachim",
+    "gender": "m",
+    "vocative": "Joachimie"
+  },
+  {
+    "name": "Jędrzej",
+    "gender": "m",
+    "vocative": "Jędrzeju"
+  },
+  {
+    "name": "Alfred",
+    "gender": "m",
+    "vocative": "Alfredzie"
+  },
+  {
+    "name": "Teodor",
+    "gender": "m",
+    "vocative": "Teodorze"
+  },
+  {
+    "name": "Leonard",
+    "gender": "m",
+    "vocative": "Leonardzie"
+  },
+  {
+    "name": "Ludwik",
+    "gender": "m",
+    "vocative": "Ludwiku"
+  },
+  {
+    "name": "Feliks",
+    "gender": "m",
+    "vocative": "Feliksie"
+  },
+  {
+    "name": "Judyta",
+    "gender": "f",
+    "vocative": "Judyto"
+  },
+  {
+    "name": "Milan",
+    "gender": "m",
+    "vocative": "Milanie"
+  },
+  {
+    "name": "Lesław",
+    "gender": "m",
+    "vocative": "Lesławie"
+  },
+  {
+    "name": "Bogumił",
+    "gender": "m",
+    "vocative": "Bogumile"
+  },
+  {
+    "name": "Nikita",
+    "gender": "m",
+    "vocative": "Nikito"
+  },
+  {
+    "name": "Adela",
+    "gender": "f",
+    "vocative": "Adelu"
+  },
+  {
+    "name": "Oliver",
+    "gender": "m",
+    "vocative": "Oliverze"
+  },
+  {
+    "name": "Gerard",
+    "gender": "m",
+    "vocative": "Gerardzie"
+  },
+  {
+    "name": "Elena",
+    "gender": "f",
+    "vocative": "Eleno"
+  },
+  {
+    "name": "Melania",
+    "gender": "f",
+    "vocative": "Melanio"
+  },
+  {
+    "name": "Juliusz",
+    "gender": "m",
+    "vocative": "Juliuszu"
+  },
+  {
+    "name": "Natasza",
+    "gender": "f",
+    "vocative": "Nataszo"
+  },
+  {
+    "name": "Denis",
+    "gender": "m",
+    "vocative": "Denisie"
+  },
+  {
+    "name": "Pavel",
+    "gender": "m",
+    "vocative": "Pavlu"
+  },
+  {
+    "name": "Aleks",
+    "gender": "m",
+    "vocative": "Aleksie"
+  },
+  {
+    "name": "Jowita",
+    "gender": "f",
+    "vocative": "Jowito"
+  },
+  {
+    "name": "Apolonia",
+    "gender": "f",
+    "vocative": "Apolonio"
+  },
+  {
+    "name": "Sofia",
+    "gender": "f",
+    "vocative": "Sofio"
+  },
+  {
+    "name": "Bianka",
+    "gender": "f",
+    "vocative": "Bianko"
+  },
+  {
+    "name": "Maksim",
+    "gender": "m",
+    "vocative": "Maksimie"
+  },
+  {
+    "name": "Michael",
+    "gender": "m",
+    "vocative": "Michaelu"
+  },
+  {
+    "name": "Franciszka",
+    "gender": "f",
+    "vocative": "Franciszko"
+  },
+  {
+    "name": "Dorian",
+    "gender": "m",
+    "vocative": "Dorianie"
+  },
+  {
+    "name": "Inga",
+    "gender": "f",
+    "vocative": "Ingo"
+  },
+  {
+    "name": "Ada",
+    "gender": "f",
+    "vocative": "Ado"
+  },
+  {
+    "name": "Martin",
+    "gender": "m",
+    "vocative": "Martinie"
+  },
+  {
+    "name": "Oleg",
+    "gender": "m",
+    "vocative": "Olegu"
+  },
+  {
+    "name": "Stepan",
+    "gender": "m",
+    "vocative": "Stepanie"
+  },
+  {
+    "name": "Klaudiusz",
+    "gender": "m",
+    "vocative": "Klaudiuszu"
+  },
+  {
+    "name": "Estera",
+    "gender": "f",
+    "vocative": "Estero"
+  },
+  {
+    "name": "Mieszko",
+    "gender": "m",
+    "vocative": "Mieszku"
+  },
+  {
+    "name": "Gustaw",
+    "gender": "m",
+    "vocative": "Gustawie"
+  },
+  {
+    "name": "Romana",
+    "gender": "f",
+    "vocative": "Romano"
+  },
+  {
+    "name": "Samuel",
+    "gender": "m",
+    "vocative": "Samuelu"
+  },
+  {
+    "name": "Kira",
+    "gender": "f",
+    "vocative": "Kiro"
+  },
+  {
+    "name": "Konstanty",
+    "gender": "m",
+    "vocative": "Konstanty"
+  },
+  {
+    "name": "Alfreda",
+    "gender": "f",
+    "vocative": "Alfredo"
+  },
+  {
+    "name": "Marzenna",
+    "gender": "f",
+    "vocative": "Marzenno"
+  },
+  {
+    "name": "Emma",
+    "gender": "f",
+    "vocative": "Emmo"
+  },
+  {
+    "name": "Julianna",
+    "gender": "f",
+    "vocative": "Julianno"
+  },
+  {
+    "name": "Eleonora",
+    "gender": "f",
+    "vocative": "Eleonoro"
+  },
+  {
+    "name": "Lilia",
+    "gender": "f",
+    "vocative": "Lilio"
+  },
+  {
+    "name": "Rita",
+    "gender": "f",
+    "vocative": "Rito"
+  },
+  {
+    "name": "Ida",
+    "gender": "f",
+    "vocative": "Ido"
+  },
+  {
+    "name": "Cyprian",
+    "gender": "m",
+    "vocative": "Cyprianie"
+  },
+  {
+    "name": "Leo",
+    "gender": "m",
+    "vocative": "Leo"
+  },
+  {
+    "name": "Bernadetta",
+    "gender": "f",
+    "vocative": "Bernadetto"
+  },
+  {
+    "name": "Eduard",
+    "gender": "m",
+    "vocative": "Eduardzie"
+  },
+  {
+    "name": "Alojzy",
+    "gender": "m",
+    "vocative": "Alojzy"
+  },
+  {
+    "name": "Florian",
+    "gender": "m",
+    "vocative": "Florianie"
+  },
+  {
+    "name": "Felicja",
+    "gender": "f",
+    "vocative": "Felicjo"
+  },
+  {
+    "name": "Ludwika",
+    "gender": "f",
+    "vocative": "Ludwiko"
+  },
+  {
+    "name": "Gaja",
+    "gender": "f",
+    "vocative": "Gajo"
+  },
+  {
+    "name": "Kevin",
+    "gender": "m",
+    "vocative": "Kevinie"
+  },
+  {
+    "name": "Alena",
+    "gender": "f",
+    "vocative": "Aleno"
+  },
+  {
+    "name": "Benedykt",
+    "gender": "m",
+    "vocative": "Benedykcie"
+  },
+  {
+    "name": "Zenona",
+    "gender": "f",
+    "vocative": "Zenono"
+  },
+  {
+    "name": "Donata",
+    "gender": "f",
+    "vocative": "Donato"
+  },
+  {
+    "name": "Amanda",
+    "gender": "f",
+    "vocative": "Amando"
+  },
+  {
+    "name": "Rajmund",
+    "gender": "m",
+    "vocative": "Rajmundzie"
+  },
+  {
+    "name": "Ludmiła",
+    "gender": "f",
+    "vocative": "Ludmiło"
+  },
+  {
+    "name": "Iwo",
+    "gender": "m",
+    "vocative": "Iwo"
+  },
+  {
+    "name": "Victor",
+    "gender": "m",
+    "vocative": "Victorze"
+  },
+  {
+    "name": "Walentyna",
+    "gender": "f",
+    "vocative": "Walentyno"
+  },
+  {
+    "name": "Leonid",
+    "gender": "m",
+    "vocative": "Leonidzie"
+  },
+  {
+    "name": "Wacława",
+    "gender": "f",
+    "vocative": "Wacławo"
+  },
+  {
+    "name": "Otylia",
+    "gender": "f",
+    "vocative": "Otylio"
+  },
+  {
+    "name": "Beniamin",
+    "gender": "m",
+    "vocative": "Beniaminie"
+  },
+  {
+    "name": "Albina",
+    "gender": "f",
+    "vocative": "Albino"
+  },
+  {
+    "name": "Ariel",
+    "gender": "m",
+    "vocative": "Arielu"
+  },
+  {
+    "name": "Kordian",
+    "gender": "m",
+    "vocative": "Kordianie"
+  },
+  {
+    "name": "Jeremi",
+    "gender": "m",
+    "vocative": "Jeremi"
+  },
+  {
+    "name": "Romualda",
+    "gender": "f",
+    "vocative": "Romualdo"
+  },
+  {
+    "name": "Marceli",
+    "gender": "m",
+    "vocative": "Marceli"
+  },
+  {
+    "name": "Irmina",
+    "gender": "f",
+    "vocative": "Irmino"
+  },
+  {
+    "name": "Zenobia",
+    "gender": "f",
+    "vocative": "Zenobio"
+  },
+  {
+    "name": "Maximilian",
+    "gender": "m",
+    "vocative": "Maximilianie"
+  },
+  {
+    "name": "Gizela",
+    "gender": "f",
+    "vocative": "Gizelo"
+  },
+  {
+    "name": "Hildegarda",
+    "gender": "f",
+    "vocative": "Hildegardo"
+  },
+  {
+    "name": "Fryderyk",
+    "gender": "m",
+    "vocative": "Fryderyku"
+  },
+  {
+    "name": "Lilla",
+    "gender": "f",
+    "vocative": "Lillo"
+  },
+  {
+    "name": "Rudolf",
+    "gender": "m",
+    "vocative": "Rudolfie"
+  },
+  {
+    "name": "Aleksy",
+    "gender": "m",
+    "vocative": "Aleksy"
+  },
+  {
+    "name": "Thomas",
+    "gender": "m",
+    "vocative": "Thomasie"
+  },
+  {
+    "name": "Sławomira",
+    "gender": "f",
+    "vocative": "Sławomiro"
+  },
+  {
+    "name": "Angelina",
+    "gender": "f",
+    "vocative": "Angelino"
+  },
+  {
+    "name": "Bohdana",
+    "gender": "f",
+    "vocative": "Bohdano"
+  },
+  {
+    "name": "Patrick",
+    "gender": "m",
+    "vocative": "Patricku"
+  },
+  {
+    "name": "Jaśmina",
+    "gender": "f",
+    "vocative": "Jaśmino"
+  },
+  {
+    "name": "Oscar",
+    "gender": "m",
+    "vocative": "Oscarze"
+  },
+  {
+    "name": "Bernarda",
+    "gender": "f",
+    "vocative": "Bernardo"
+  },
+  {
+    "name": "Wincenty",
+    "gender": "m",
+    "vocative": "Wincenty"
+  },
+  {
+    "name": "Hieronim",
+    "gender": "m",
+    "vocative": "Hieronimie"
+  },
+  {
+    "name": "Erwin",
+    "gender": "m",
+    "vocative": "Erwinie"
+  },
+  {
+    "name": "Irina",
+    "gender": "f",
+    "vocative": "Irino"
+  },
+  {
+    "name": "Roland",
+    "gender": "m",
+    "vocative": "Rolandzie"
+  },
+  {
+    "name": "Eryka",
+    "gender": "f",
+    "vocative": "Eryko"
+  },
+  {
+    "name": "Sergiusz",
+    "gender": "m",
+    "vocative": "Sergiuszu"
+  },
+  {
+    "name": "Jagna",
+    "gender": "f",
+    "vocative": "Jagno"
+  },
+  {
+    "name": "Longina",
+    "gender": "f",
+    "vocative": "Longino"
+  },
+  {
+    "name": "Nicolas",
+    "gender": "m",
+    "vocative": "Nicolasie"
+  },
+  {
+    "name": "Amadeusz",
+    "gender": "m",
+    "vocative": "Amadeuszu"
+  },
+  {
+    "name": "Faustyna",
+    "gender": "f",
+    "vocative": "Faustyno"
+  },
+  {
+    "name": "Olgierd",
+    "gender": "m",
+    "vocative": "Olgierdzie"
+  },
+  {
+    "name": "Marina",
+    "gender": "f",
+    "vocative": "Marino"
+  },
+  {
+    "name": "Ryszarda",
+    "gender": "f",
+    "vocative": "Ryszardo"
+  },
+  {
+    "name": "Zygfryd",
+    "gender": "m",
+    "vocative": "Zygfrydzie"
+  },
+  {
+    "name": "Pelagia",
+    "gender": "f",
+    "vocative": "Pelagio"
+  },
+  {
+    "name": "Peter",
+    "gender": "m",
+    "vocative": "Peterze"
+  },
+  {
+    "name": "Waleria",
+    "gender": "f",
+    "vocative": "Walerio"
+  },
+  {
+    "name": "Maurycy",
+    "gender": "m",
+    "vocative": "Maurycy"
+  },
+  {
+    "name": "Makar",
+    "gender": "m",
+    "vocative": "Makarze"
+  },
+  {
+    "name": "Samanta",
+    "gender": "f",
+    "vocative": "Samanto"
+  },
+  {
+    "name": "Teodora",
+    "gender": "f",
+    "vocative": "Teodoro"
+  },
+  {
+    "name": "Teodozja",
+    "gender": "f",
+    "vocative": "Teodozjo"
+  },
+  {
+    "name": "Olimpia",
+    "gender": "f",
+    "vocative": "Olimpio"
+  },
+  {
+    "name": "Emilian",
+    "gender": "m",
+    "vocative": "Emilianie"
+  },
+  {
+    "name": "Ksenia",
+    "gender": "f",
+    "vocative": "Kseniu"
+  },
+  {
+    "name": "Marcela",
+    "gender": "f",
+    "vocative": "Marcelo"
+  },
+  {
+    "name": "Adelajda",
+    "gender": "f",
+    "vocative": "Adelajdo"
+  },
+  {
+    "name": "Mikita",
+    "gender": "m",
+    "vocative": "Mikito"
+  },
+  {
+    "name": "Noemi",
+    "gender": "f",
+    "vocative": "Noemi"
+  },
+  {
+    "name": "Arsen",
+    "gender": "m",
+    "vocative": "Arsenie"
+  },
+  {
+    "name": "Benjamin",
+    "gender": "m",
+    "vocative": "Benjaminie"
+  },
+  {
+    "name": "Vladimir",
+    "gender": "m",
+    "vocative": "Vladimirze"
+  },
+  {
+    "name": "Maryla",
+    "gender": "f",
+    "vocative": "Marylu"
+  },
+  {
+    "name": "Lea",
+    "gender": "f",
+    "vocative": "Leo"
+  },
+  {
+    "name": "Oktawia",
+    "gender": "f",
+    "vocative": "Oktawio"
+  },
+  {
+    "name": "Konstancja",
+    "gender": "f",
+    "vocative": "Konstancjo"
+  },
+  {
+    "name": "Nathan",
+    "gender": "m",
+    "vocative": "Nathanie"
+  },
+  {
+    "name": "Jacob",
+    "gender": "m",
+    "vocative": "Jacobie"
+  },
+  {
+    "name": "Brunon",
+    "gender": "m",
+    "vocative": "Brunonie"
+  },
+  {
+    "name": "Walenty",
+    "gender": "m",
+    "vocative": "Walenty"
+  },
+  {
+    "name": "Christian",
+    "gender": "m",
+    "vocative": "Christianie"
+  },
+  {
+    "name": "Hugo",
+    "gender": "m",
+    "vocative": "Hugo"
+  },
+  {
+    "name": "Arnold",
+    "gender": "m",
+    "vocative": "Arnoldzie"
+  },
+  {
+    "name": "Jeremiasz",
+    "gender": "m",
+    "vocative": "Jeremiaszu"
+  },
+  {
+    "name": "Max",
+    "gender": "m",
+    "vocative": "Maksie"
+  },
+  {
+    "name": "Augustyn",
+    "gender": "m",
+    "vocative": "Augustynie"
+  },
+  {
+    "name": "Leopold",
+    "gender": "m",
+    "vocative": "Leopoldzie"
+  },
+  {
+    "name": "Lucja",
+    "gender": "f",
+    "vocative": "Lucjo"
+  },
+  {
+    "name": "Mila",
+    "gender": "f",
+    "vocative": "Milu"
+  },
+  {
+    "name": "Zyta",
+    "gender": "f",
+    "vocative": "Zyto"
+  },
+  {
+    "name": "Stella",
+    "gender": "f",
+    "vocative": "Stello"
+  },
+  {
+    "name": "Oktawian",
+    "gender": "m",
+    "vocative": "Oktawianie"
+  },
+  {
+    "name": "Michelle",
+    "gender": "f",
+    "vocative": "Michelle"
+  },
+  {
+    "name": "Adelina",
+    "gender": "f",
+    "vocative": "Adelino"
+  },
+  {
+    "name": "Zinaida",
+    "gender": "f",
+    "vocative": "Zinaido"
+  },
+  {
+    "name": "Timur",
+    "gender": "m",
+    "vocative": "Timurze"
+  },
+  {
+    "name": "Bogna",
+    "gender": "f",
+    "vocative": "Bogno"
+  },
+  {
+    "name": "John",
+    "gender": "m",
+    "vocative": "Johnie"
+  },
+  {
+    "name": "Mirella",
+    "gender": "f",
+    "vocative": "Mirello"
+  },
+  {
+    "name": "Paul",
+    "gender": "m",
+    "vocative": "Paulu"
+  },
+  {
+    "name": "Emanuel",
+    "gender": "m",
+    "vocative": "Emanuelu"
+  },
+  {
+    "name": "Herbert",
+    "gender": "m",
+    "vocative": "Herbercie"
+  },
+  {
+    "name": "Ali",
+    "gender": "m",
+    "vocative": "Ali"
+  },
+  {
+    "name": "Anatol",
+    "gender": "m",
+    "vocative": "Anatolu"
+  },
+  {
+    "name": "Miron",
+    "gender": "m",
+    "vocative": "Mironie"
+  },
+  {
+    "name": "Juan",
+    "gender": "m",
+    "vocative": "Juanie"
+  },
+  {
+    "name": "Orest",
+    "gender": "m",
+    "vocative": "Oreście"
+  },
+  {
+    "name": "Korneliusz",
+    "gender": "m",
+    "vocative": "Korneliuszu"
+  },
+  {
+    "name": "Jonasz",
+    "gender": "m",
+    "vocative": "Jonaszu"
+  },
+  {
+    "name": "Aron",
+    "gender": "m",
+    "vocative": "Aronie"
+  },
+  {
+    "name": "Leonarda",
+    "gender": "f",
+    "vocative": "Leonardo"
+  },
+  {
+    "name": "Wilhelm",
+    "gender": "m",
+    "vocative": "Wilhelmie"
+  },
+  {
+    "name": "Xavier",
+    "gender": "m",
+    "vocative": "Xavierze"
+  },
+  {
+    "name": "Jonatan",
+    "gender": "m",
+    "vocative": "Jonatanie"
+  },
+  {
+    "name": "Edwin",
+    "gender": "m",
+    "vocative": "Edwinie"
+  },
+  {
+    "name": "Albin",
+    "gender": "m",
+    "vocative": "Albinie"
+  },
+  {
+    "name": "Ola",
+    "gender": "f",
+    "vocative": "Olu"
+  },
+  {
+    "name": "Angela",
+    "gender": "f",
+    "vocative": "Angelo"
+  },
+  {
+    "name": "Mohamed",
+    "gender": "m",
+    "vocative": "Mohamedzie"
+  },
+  {
+    "name": "Kasper",
+    "gender": "m",
+    "vocative": "Kasprze"
+  },
+  {
+    "name": "Christopher",
+    "gender": "m",
+    "vocative": "Christopherze"
+  },
+  {
+    "name": "Miriam",
+    "gender": "f",
+    "vocative": "Miriam"
+  },
+  {
+    "name": "Adolf",
+    "gender": "m",
+    "vocative": "Adolfie"
+  },
+  {
+    "name": "Vincent",
+    "gender": "m",
+    "vocative": "Vincencie"
+  },
+  {
+    "name": "Krzysztofa",
+    "gender": "f",
+    "vocative": "Krzysztofo"
+  },
+  {
+    "name": "Walter",
+    "gender": "m",
+    "vocative": "Walterze"
+  },
+  {
+    "name": "Philip",
+    "gender": "m",
+    "vocative": "Philipie"
+  },
+  {
+    "name": "Ziemowit",
+    "gender": "m",
+    "vocative": "Ziemowicie"
+  },
+  {
+    "name": "Feliksa",
+    "gender": "f",
+    "vocative": "Felikso"
+  },
+  {
+    "name": "Andreas",
+    "gender": "m",
+    "vocative": "Andreasie"
+  },
+  {
+    "name": "Tytus",
+    "gender": "m",
+    "vocative": "Tytusie"
+  },
+  {
+    "name": "Manfred",
+    "gender": "m",
+    "vocative": "Manfredzie"
+  },
+  {
+    "name": "Kryspin",
+    "gender": "m",
+    "vocative": "Kryspinie"
+  },
+  {
+    "name": "Antonia",
+    "gender": "f",
+    "vocative": "Antonio"
+  },
+  {
+    "name": "Rafael",
+    "gender": "m",
+    "vocative": "Rafaelu"
+  },
+  {
+    "name": "Jose",
+    "gender": "m",
+    "vocative": "Jose"
+  },
+  {
+    "name": "Jonathan",
+    "gender": "m",
+    "vocative": "Jonathanie"
+  },
+  {
+    "name": "Luis",
+    "gender": "m",
+    "vocative": "Luisie"
+  },
+  {
+    "name": "Galina",
+    "gender": "f",
+    "vocative": "Galino"
+  },
+  {
+    "name": "Elina",
+    "gender": "f",
+    "vocative": "Elino"
+  },
+  {
+    "name": "Ostap",
+    "gender": "m",
+    "vocative": "Ostapie"
+  },
+  {
+    "name": "Helmut",
+    "gender": "m",
+    "vocative": "Helmucie"
+  },
+  {
+    "name": "Maks",
+    "gender": "m",
+    "vocative": "Maksie"
+  },
+  {
+    "name": "Marco",
+    "gender": "m",
+    "vocative": "Marco"
+  },
+  {
+    "name": "Nadzieja",
+    "gender": "f",
+    "vocative": "Nadziejo"
+  },
+  {
+    "name": "Muhammad",
+    "gender": "m",
+    "vocative": "Muhammadzie"
+  },
+  {
+    "name": "Roma",
+    "gender": "f",
+    "vocative": "Romo"
+  },
+  {
+    "name": "Carlos",
+    "gender": "m",
+    "vocative": "Carlosie"
+  },
+  {
+    "name": "Alfons",
+    "gender": "m",
+    "vocative": "Alfonsie"
+  },
+  {
+    "name": "William",
+    "gender": "m",
+    "vocative": "Williamie"
+  }
+]

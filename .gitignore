@@ -1,0 +1,7 @@
+/node_modules
+/dist
+/vendor
+/.idea
+/.phpunit.cache
+/composer.lock
+/scripts/pl/.cache
