@@ -1,7 +1,7 @@
 {
     "name": "mscode-pl/vocative",
-    "description": "Address people by first name in their language: vocative case, gender and salutation. Starting with Polish.",
-    "keywords": ["vocative", "names", "first-name", "gender", "salutation", "i18n", "polish", "wolacz"],
+    "description": "Address people by first name in their language: vocative case, gender and salutation. For Polish, Ukrainian, Czech, Serbian and Croatian.",
+    "keywords": ["vocative", "names", "first-name", "gender", "salutation", "i18n", "polish", "ukrainian", "czech", "serbian", "croatian", "wolacz"],
     "homepage": "https://github.com/mscode-pl/vocative",
     "type": "library",
     "license": "MIT",

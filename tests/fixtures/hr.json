@@ -1,0 +1,147 @@
+[
+  {
+    "name": "Ivan",
+    "gender": "m",
+    "vocative": "Ivane"
+  },
+  {
+    "name": "Josip",
+    "gender": "m",
+    "vocative": "Josipe"
+  },
+  {
+    "name": "Ante",
+    "gender": "m",
+    "vocative": "Ante"
+  },
+  {
+    "name": "Tomislav",
+    "gender": "m",
+    "vocative": "Tomislave"
+  },
+  {
+    "name": "Marko",
+    "gender": "m",
+    "vocative": "Marko"
+  },
+  {
+    "name": "Luka",
+    "gender": "m",
+    "vocative": "Luka"
+  },
+  {
+    "name": "Petar",
+    "gender": "m",
+    "vocative": "Petre"
+  },
+  {
+    "name": "Mario",
+    "gender": "m",
+    "vocative": "Mario"
+  },
+  {
+    "name": "Hrvoje",
+    "gender": "m",
+    "vocative": "Hrvoje"
+  },
+  {
+    "name": "Davor",
+    "gender": "m",
+    "vocative": "Davore"
+  },
+  {
+    "name": "Damir",
+    "gender": "m",
+    "vocative": "Damire"
+  },
+  {
+    "name": "Branimir",
+    "gender": "m",
+    "vocative": "Branimire"
+  },
+  {
+    "name": "Kristijan",
+    "gender": "m",
+    "vocative": "Kristijane"
+  },
+  {
+    "name": "Mateo",
+    "gender": "m",
+    "vocative": "Mateo"
+  },
+  {
+    "name": "Ivica",
+    "gender": "m",
+    "vocative": "Ivice"
+  },
+  {
+    "name": "Stjepan",
+    "gender": "m",
+    "vocative": "Stjepane"
+  },
+  {
+    "name": "Krešimir",
+    "gender": "m",
+    "vocative": "Krešimire"
+  },
+  {
+    "name": "Zvonimir",
+    "gender": "m",
+    "vocative": "Zvonimire"
+  },
+  {
+    "name": "Matej",
+    "gender": "m",
+    "vocative": "Mateju"
+  },
+  {
+    "name": "Ivo",
+    "gender": "m",
+    "vocative": "Ivo"
+  },
+  {
+    "name": "Ana",
+    "gender": "f",
+    "vocative": "Ana"
+  },
+  {
+    "name": "Marija",
+    "gender": "f",
+    "vocative": "Marija"
+  },
+  {
+    "name": "Ivana",
+    "gender": "f",
+    "vocative": "Ivana"
+  },
+  {
+    "name": "Petra",
+    "gender": "f",
+    "vocative": "Petra"
+  },
+  {
+    "name": "Katarina",
+    "gender": "f",
+    "vocative": "Katarina"
+  },
+  {
+    "name": "Lucija",
+    "gender": "f",
+    "vocative": "Lucija"
+  },
+  {
+    "name": "Milica",
+    "gender": "f",
+    "vocative": "Milice"
+  },
+  {
+    "name": "Nives",
+    "gender": "f",
+    "vocative": "Nives"
+  },
+  {
+    "name": "Ljubica",
+    "gender": "f",
+    "vocative": "Ljubice"
+  }
+]

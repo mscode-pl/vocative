@@ -1,0 +1,302 @@
+[
+  {
+    "name": "Олександр",
+    "gender": "m",
+    "vocative": "Олександре"
+  },
+  {
+    "name": "Андрій",
+    "gender": "m",
+    "vocative": "Андрію"
+  },
+  {
+    "name": "Сергій",
+    "gender": "m",
+    "vocative": "Сергію"
+  },
+  {
+    "name": "Дмитро",
+    "gender": "m",
+    "vocative": "Дмитре"
+  },
+  {
+    "name": "Іван",
+    "gender": "m",
+    "vocative": "Іване"
+  },
+  {
+    "name": "Петро",
+    "gender": "m",
+    "vocative": "Петре"
+  },
+  {
+    "name": "Михайло",
+    "gender": "m",
+    "vocative": "Михайле"
+  },
+  {
+    "name": "Василь",
+    "gender": "m",
+    "vocative": "Василю"
+  },
+  {
+    "name": "Ігор",
+    "gender": "m",
+    "vocative": "Ігорю"
+  },
+  {
+    "name": "Олег",
+    "gender": "m",
+    "vocative": "Олегу"
+  },
+  {
+    "name": "Богдан",
+    "gender": "m",
+    "vocative": "Богдане"
+  },
+  {
+    "name": "Тарас",
+    "gender": "m",
+    "vocative": "Тарасе"
+  },
+  {
+    "name": "Максим",
+    "gender": "m",
+    "vocative": "Максиме"
+  },
+  {
+    "name": "Володимир",
+    "gender": "m",
+    "vocative": "Володимире"
+  },
+  {
+    "name": "Віктор",
+    "gender": "m",
+    "vocative": "Вікторе"
+  },
+  {
+    "name": "Микола",
+    "gender": "m",
+    "vocative": "Миколо"
+  },
+  {
+    "name": "Юрій",
+    "gender": "m",
+    "vocative": "Юрію"
+  },
+  {
+    "name": "Олексій",
+    "gender": "m",
+    "vocative": "Олексію"
+  },
+  {
+    "name": "Павло",
+    "gender": "m",
+    "vocative": "Павле"
+  },
+  {
+    "name": "Роман",
+    "gender": "m",
+    "vocative": "Романе"
+  },
+  {
+    "name": "Ярослав",
+    "gender": "m",
+    "vocative": "Ярославе"
+  },
+  {
+    "name": "Назар",
+    "gender": "m",
+    "vocative": "Назаре"
+  },
+  {
+    "name": "Степан",
+    "gender": "m",
+    "vocative": "Степане"
+  },
+  {
+    "name": "Денис",
+    "gender": "m",
+    "vocative": "Денисе"
+  },
+  {
+    "name": "Юрко",
+    "gender": "m",
+    "vocative": "Юрку"
+  },
+  {
+    "name": "Ілля",
+    "gender": "m",
+    "vocative": "Ілле"
+  },
+  {
+    "name": "Артем",
+    "gender": "m",
+    "vocative": "Артеме"
+  },
+  {
+    "name": "Данило",
+    "gender": "m",
+    "vocative": "Даниле"
+  },
+  {
+    "name": "Валерій",
+    "gender": "m",
+    "vocative": "Валерію"
+  },
+  {
+    "name": "Остап",
+    "gender": "m",
+    "vocative": "Остапе"
+  },
+  {
+    "name": "Святослав",
+    "gender": "m",
+    "vocative": "Святославе"
+  },
+  {
+    "name": "Лука",
+    "gender": "m",
+    "vocative": "Луко"
+  },
+  {
+    "name": "Анна",
+    "gender": "f",
+    "vocative": "Анно"
+  },
+  {
+    "name": "Олена",
+    "gender": "f",
+    "vocative": "Олено"
+  },
+  {
+    "name": "Тетяна",
+    "gender": "f",
+    "vocative": "Тетяно"
+  },
+  {
+    "name": "Оксана",
+    "gender": "f",
+    "vocative": "Оксано"
+  },
+  {
+    "name": "Ірина",
+    "gender": "f",
+    "vocative": "Ірино"
+  },
+  {
+    "name": "Наталя",
+    "gender": "f",
+    "vocative": "Наталю"
+  },
+  {
+    "name": "Юлія",
+    "gender": "f",
+    "vocative": "Юліє"
+  },
+  {
+    "name": "Марія",
+    "gender": "f",
+    "vocative": "Маріє"
+  },
+  {
+    "name": "Софія",
+    "gender": "f",
+    "vocative": "Софіє"
+  },
+  {
+    "name": "Анастасія",
+    "gender": "f",
+    "vocative": "Анастасіє"
+  },
+  {
+    "name": "Ольга",
+    "gender": "f",
+    "vocative": "Ольго"
+  },
+  {
+    "name": "Галина",
+    "gender": "f",
+    "vocative": "Галино"
+  },
+  {
+    "name": "Людмила",
+    "gender": "f",
+    "vocative": "Людмило"
+  },
+  {
+    "name": "Світлана",
+    "gender": "f",
+    "vocative": "Світлано"
+  },
+  {
+    "name": "Вікторія",
+    "gender": "f",
+    "vocative": "Вікторіє"
+  },
+  {
+    "name": "Катерина",
+    "gender": "f",
+    "vocative": "Катерино"
+  },
+  {
+    "name": "Христина",
+    "gender": "f",
+    "vocative": "Христино"
+  },
+  {
+    "name": "Оля",
+    "gender": "f",
+    "vocative": "Олю"
+  },
+  {
+    "name": "Юля",
+    "gender": "f",
+    "vocative": "Юлю"
+  },
+  {
+    "name": "Надія",
+    "gender": "f",
+    "vocative": "Надіє"
+  },
+  {
+    "name": "Любов",
+    "gender": "f",
+    "vocative": "Любове"
+  },
+  {
+    "name": "Ганна",
+    "gender": "f",
+    "vocative": "Ганно"
+  },
+  {
+    "name": "Мар'яна",
+    "gender": "f",
+    "vocative": "Мар'яно"
+  },
+  {
+    "name": "Леся",
+    "gender": "f",
+    "vocative": "Лесю"
+  },
+  {
+    "name": "Валентина",
+    "gender": "f",
+    "vocative": "Валентино"
+  },
+  {
+    "name": "Дарина",
+    "gender": "f",
+    "vocative": "Дарино"
+  },
+  {
+    "name": "Іванна",
+    "gender": "f",
+    "vocative": "Іванно"
+  },
+  {
+    "name": "Соломія",
+    "gender": "f",
+    "vocative": "Соломіє"
+  }
+]

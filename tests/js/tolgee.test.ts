@@ -3,11 +3,12 @@ import { TolgeeCore } from '@tolgee/core';
 import { describe, expect, it } from 'vitest';
 import { gender, polish } from '../../src/js/pl/index.js';
 import { VocativePlugin } from '../../src/js/tolgee.js';
+import { ukrainian } from '../../src/js/uk/index.js';
 
 async function setup(language: string) {
   const tolgee = TolgeeCore()
     .use(FormatIcu())
-    .use(VocativePlugin({ languages: [polish] }))
+    .use(VocativePlugin({ languages: [polish, ukrainian] }))
     .init({
       language,
       staticData: {
@@ -18,6 +19,7 @@ async function setup(language: string) {
         },
         'pl-PL': { hello: 'Dzień dobry, {name, vocative}' },
         en: { hello: 'Hi {name, vocative}!' },
+        uk: { hello: 'Привіт, {name, vocative}!' },
       },
     });
   await tolgee.run();
@@ -40,6 +42,11 @@ describe('Tolgee plugin', () => {
   it('falls back to the base language of a regional code', async () => {
     const tolgee = await setup('pl-PL');
     expect(tolgee.t('hello', { name: 'Paweł' })).toBe('Dzień dobry, Pawle');
+  });
+
+  it('picks the rules of the language being shown', async () => {
+    const tolgee = await setup('uk');
+    expect(tolgee.t('hello', { name: 'Олександр' })).toBe('Привіт, Олександре!');
   });
 
   it('leaves the name as it is in a language without rules', async () => {

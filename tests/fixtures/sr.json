@@ -1,0 +1,247 @@
+[
+  {
+    "name": "Ivan",
+    "gender": "m",
+    "vocative": "Ivane"
+  },
+  {
+    "name": "Marko",
+    "gender": "m",
+    "vocative": "Marko"
+  },
+  {
+    "name": "Petar",
+    "gender": "m",
+    "vocative": "Petre"
+  },
+  {
+    "name": "Aleksandar",
+    "gender": "m",
+    "vocative": "Aleksandre"
+  },
+  {
+    "name": "Miloš",
+    "gender": "m",
+    "vocative": "Milošu"
+  },
+  {
+    "name": "Nikola",
+    "gender": "m",
+    "vocative": "Nikola"
+  },
+  {
+    "name": "Luka",
+    "gender": "m",
+    "vocative": "Luka"
+  },
+  {
+    "name": "Stefan",
+    "gender": "m",
+    "vocative": "Stefane"
+  },
+  {
+    "name": "Dragan",
+    "gender": "m",
+    "vocative": "Dragane"
+  },
+  {
+    "name": "Goran",
+    "gender": "m",
+    "vocative": "Gorane"
+  },
+  {
+    "name": "Zoran",
+    "gender": "m",
+    "vocative": "Zorane"
+  },
+  {
+    "name": "Milan",
+    "gender": "m",
+    "vocative": "Milane"
+  },
+  {
+    "name": "Nenad",
+    "gender": "m",
+    "vocative": "Nenade"
+  },
+  {
+    "name": "Dejan",
+    "gender": "m",
+    "vocative": "Dejane"
+  },
+  {
+    "name": "Bojan",
+    "gender": "m",
+    "vocative": "Bojane"
+  },
+  {
+    "name": "Dušan",
+    "gender": "m",
+    "vocative": "Dušane"
+  },
+  {
+    "name": "Vladimir",
+    "gender": "m",
+    "vocative": "Vladimire"
+  },
+  {
+    "name": "Igor",
+    "gender": "m",
+    "vocative": "Igore"
+  },
+  {
+    "name": "Filip",
+    "gender": "m",
+    "vocative": "Filipe"
+  },
+  {
+    "name": "Vuk",
+    "gender": "m",
+    "vocative": "Vuče"
+  },
+  {
+    "name": "Andrej",
+    "gender": "m",
+    "vocative": "Andreju"
+  },
+  {
+    "name": "Ivica",
+    "gender": "m",
+    "vocative": "Ivice"
+  },
+  {
+    "name": "Nemanja",
+    "gender": "m",
+    "vocative": "Nemanja"
+  },
+  {
+    "name": "Đorđe",
+    "gender": "m",
+    "vocative": "Đorđe"
+  },
+  {
+    "name": "Lazar",
+    "gender": "m",
+    "vocative": "Lazare"
+  },
+  {
+    "name": "Ana",
+    "gender": "f",
+    "vocative": "Ana"
+  },
+  {
+    "name": "Marija",
+    "gender": "f",
+    "vocative": "Marija"
+  },
+  {
+    "name": "Milica",
+    "gender": "f",
+    "vocative": "Milice"
+  },
+  {
+    "name": "Jelena",
+    "gender": "f",
+    "vocative": "Jelena"
+  },
+  {
+    "name": "Ivana",
+    "gender": "f",
+    "vocative": "Ivana"
+  },
+  {
+    "name": "Jovana",
+    "gender": "f",
+    "vocative": "Jovana"
+  },
+  {
+    "name": "Danica",
+    "gender": "f",
+    "vocative": "Danice"
+  },
+  {
+    "name": "Ljubica",
+    "gender": "f",
+    "vocative": "Ljubice"
+  },
+  {
+    "name": "Ines",
+    "gender": "f",
+    "vocative": "Ines"
+  },
+  {
+    "name": "Петар",
+    "gender": "m",
+    "vocative": "Петре"
+  },
+  {
+    "name": "Милош",
+    "gender": "m",
+    "vocative": "Милошу"
+  },
+  {
+    "name": "Вук",
+    "gender": "m",
+    "vocative": "Вуче"
+  },
+  {
+    "name": "Јован",
+    "gender": "m",
+    "vocative": "Јоване"
+  },
+  {
+    "name": "Љубомир",
+    "gender": "m",
+    "vocative": "Љубомире"
+  },
+  {
+    "name": "Никола",
+    "gender": "m",
+    "vocative": "Никола"
+  },
+  {
+    "name": "Душан",
+    "gender": "m",
+    "vocative": "Душане"
+  },
+  {
+    "name": "Немања",
+    "gender": "m",
+    "vocative": "Немања"
+  },
+  {
+    "name": "Ђорђе",
+    "gender": "m",
+    "vocative": "Ђорђе"
+  },
+  {
+    "name": "Александар",
+    "gender": "m",
+    "vocative": "Александре"
+  },
+  {
+    "name": "Ивица",
+    "gender": "m",
+    "vocative": "Ивице"
+  },
+  {
+    "name": "Милица",
+    "gender": "f",
+    "vocative": "Милице"
+  },
+  {
+    "name": "Јелена",
+    "gender": "f",
+    "vocative": "Јелена"
+  },
+  {
+    "name": "Љубица",
+    "gender": "f",
+    "vocative": "Љубице"
+  },
+  {
+    "name": "Ана",
+    "gender": "f",
+    "vocative": "Ана"
+  }
+]
