@@ -1,7 +1,7 @@
 {
   "name": "@mscode-pl/vocative",
   "version": "0.1.0",
-  "description": "Address people by first name in their language: vocative case, gender and salutation. JavaScript and PHP, starting with Polish.",
+  "description": "Address people by first name in their language: vocative case, gender and salutation. JavaScript and PHP, for Polish, Ukrainian, Czech, Serbian and Croatian.",
   "license": "MIT",
   "author": "MSCode (https://mscode.pl)",
   "type": "module",
@@ -19,6 +19,10 @@
     "salutation",
     "i18n",
     "polish",
+    "ukrainian",
+    "czech",
+    "serbian",
+    "croatian",
     "wolacz",
     "personalization",
     "email",
@@ -33,6 +37,22 @@
     "./pl": {
       "types": "./dist/pl/index.d.ts",
       "default": "./dist/pl/index.js"
+    },
+    "./cs": {
+      "types": "./dist/cs/index.d.ts",
+      "default": "./dist/cs/index.js"
+    },
+    "./hr": {
+      "types": "./dist/hr/index.d.ts",
+      "default": "./dist/hr/index.js"
+    },
+    "./sr": {
+      "types": "./dist/sr/index.d.ts",
+      "default": "./dist/sr/index.js"
+    },
+    "./uk": {
+      "types": "./dist/uk/index.d.ts",
+      "default": "./dist/uk/index.js"
     },
     "./tolgee": {
       "types": "./dist/tolgee.d.ts",

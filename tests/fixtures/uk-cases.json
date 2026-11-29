@@ -1,0 +1,75 @@
+[
+  {
+    "name": "Олександр",
+    "vocative": "Олександре",
+    "gender": "m",
+    "formal": "Пане Олександре"
+  },
+  {
+    "name": "Тетяна",
+    "vocative": "Тетяно",
+    "gender": "f",
+    "formal": "Пані Тетяно"
+  },
+  {
+    "name": "ОЛЕНА",
+    "vocative": "ОЛЕНО",
+    "gender": "f"
+  },
+  {
+    "name": "олена",
+    "vocative": "олено",
+    "gender": "f"
+  },
+  {
+    "name": "Анна-Марія",
+    "vocative": "Анно-Маріє",
+    "gender": "f"
+  },
+  {
+    "name": "Іван П.",
+    "vocative": "Іване П.",
+    "gender": "m",
+    "formal": "Пане Іване П."
+  },
+  {
+    "name": "Саша",
+    "vocative": "Сашо",
+    "gender": null,
+    "formal": "Сашо"
+  },
+  {
+    "name": "Олена9632",
+    "vocative": "Олено",
+    "gender": "f"
+  },
+  {
+    "name": "ОленаКо12",
+    "vocative": "Олено",
+    "gender": "f"
+  },
+  {
+    "name": "Oleksandr",
+    "vocative": "Oleksandr",
+    "gender": null,
+    "formal": "Oleksandr"
+  },
+  {
+    "name": "  Ірина  ",
+    "vocative": "  Ірино  ",
+    "gender": "f",
+    "formal": "Пані Ірино"
+  },
+  {
+    "name": "",
+    "vocative": "",
+    "gender": null,
+    "formal": ""
+  },
+  {
+    "name": "123",
+    "vocative": "",
+    "gender": null,
+    "formal": ""
+  }
+]

@@ -3,11 +3,12 @@ import { TolgeeCore } from '@tolgee/core';
 import { describe, expect, it } from 'vitest';
 import { gender, polish } from '../../src/js/pl/index.js';
 import { VocativePlugin } from '../../src/js/tolgee.js';
+import { ukrainian } from '../../src/js/uk/index.js';
 
 async function setup(language: string) {
   const tolgee = TolgeeCore()
     .use(FormatIcu())
-    .use(VocativePlugin({ languages: [polish] }))
+    .use(VocativePlugin({ languages: [polish, ukrainian] }))
     .init({
       language,
       staticData: {
@@ -18,6 +19,7 @@ async function setup(language: string) {
         },
         'pl-PL': { hello: 'Dzień dobry, {name, vocative}' },
         en: { hello: 'Hi {name, vocative}!' },
+        uk: { hello: 'Привіт, {name, vocative}!' },
       },
     });
   await tolgee.run();
@@ -42,14 +44,19 @@ describe('Tolgee plugin', () => {
     expect(tolgee.t('hello', { name: 'Paweł' })).toBe('Dzień dobry, Pawle');
   });
 
+  it('picks the rules of the language being shown', async () => {
+    const tolgee = await setup('uk');
+    expect(tolgee.t('hello', { name: 'Олександр' })).toBe('Привіт, Олександре!');
+  });
+
   it('leaves the name as it is in a language without rules', async () => {
     const tolgee = await setup('en');
     expect(tolgee.t('hello', { name: 'Anna' })).toBe('Hi Anna!');
   });
 
-  it('keeps apostrophes and braces in names literal', async () => {
+  it('keeps apostrophes literal and drops braces without breaking ICU', async () => {
     const tolgee = await setup('pl');
     expect(tolgee.t('hello', { name: "O'Brian" })).toBe("Cześć O'Brianie!");
-    expect(tolgee.t('hello', { name: 'Jan {1}' })).toBe('Cześć Janie {1}!');
+    expect(tolgee.t('hello', { name: 'Jan {1}' })).toBe('Cześć Janie!');
   });
 });

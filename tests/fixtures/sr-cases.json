@@ -1,0 +1,59 @@
+[
+  {
+    "name": "Petar",
+    "vocative": "Petre",
+    "gender": "m",
+    "formal": "Gospodine Petre"
+  },
+  {
+    "name": "Петар",
+    "vocative": "Петре",
+    "gender": "m",
+    "formal": "Господине Петре"
+  },
+  {
+    "name": "Milica",
+    "vocative": "Milice",
+    "gender": "f",
+    "formal": "Gospođo Milice"
+  },
+  {
+    "name": "Милица",
+    "vocative": "Милице",
+    "gender": "f",
+    "formal": "Госпођо Милице"
+  },
+  {
+    "name": "ПЕТАР",
+    "vocative": "ПЕТРЕ",
+    "gender": "m"
+  },
+  {
+    "name": "Saša",
+    "vocative": "Saša",
+    "gender": null,
+    "formal": "Saša"
+  },
+  {
+    "name": "Miloš123",
+    "vocative": "Milošu",
+    "gender": "m"
+  },
+  {
+    "name": "Jovan P.",
+    "vocative": "Jovane P.",
+    "gender": "m"
+  },
+  {
+    "name": "",
+    "vocative": "",
+    "gender": null,
+    "formal": ""
+  },
+  {
+    "name": "123",
+    "vocative": "",
+    "gender": null,
+    "formal": ""
+  }
+]

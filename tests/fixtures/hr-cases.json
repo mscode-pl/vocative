@@ -1,0 +1,41 @@
+[
+  {
+    "name": "Ivan",
+    "vocative": "Ivane",
+    "gender": "m",
+    "formal": "Gospodine Ivane"
+  },
+  {
+    "name": "Ana",
+    "vocative": "Ana",
+    "gender": "f",
+    "formal": "Gospođo Ana"
+  },
+  {
+    "name": "IVAN",
+    "vocative": "IVANE",
+    "gender": "m"
+  },
+  {
+    "name": "Ivan Marko",
+    "vocative": "Ivane Marko",
+    "gender": "m"
+  },
+  {
+    "name": "Josip_77",
+    "vocative": "Josipe",
+    "gender": "m"
+  },
+  {
+    "name": "",
+    "vocative": "",
+    "gender": null,
+    "formal": ""
+  },
+  {
+    "name": "123",
+    "vocative": "",
+    "gender": null,
+    "formal": ""
+  }
+]

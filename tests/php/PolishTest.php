@@ -39,9 +39,10 @@ it('returns the vocative as the informal salutation', function () {
 
 it('picks a language by code', function () {
     expect(Vocative::for('PL')->vocative('Anna'))->toBe('Anno')
-        ->and(Vocative::languages())->toBe(['pl']);
+        ->and(Vocative::for('sr_Latn')->vocative('Petar'))->toBe('Petre')
+        ->and(Vocative::languages())->toBe(['pl', 'cs', 'hr', 'sr', 'uk']);
 });
 
 it('rejects a language it does not know', function () {
     Vocative::for('xx');
-})->throws(InvalidArgumentException::class, 'Available: pl');
+})->throws(InvalidArgumentException::class, 'Available: pl, cs, hr, sr, uk');
