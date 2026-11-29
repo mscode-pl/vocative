@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  In Polish you greet Anna with "Cześć Anno" and Mateusz with "Cześć Mateuszu". Most apps print "Cześć Anna" because the name comes straight from a form. Vocative turns a first name into the form you address someone with, tells you whether it is a man's or a woman's name, and builds the formal greeting. The same rules ship for JavaScript and PHP, and a Tolgee plugin does it inside your translations.
+  In Polish you greet Anna with "Cześć Anno" and Mateusz with "Cześć Mateuszu". Most apps print "Cześć Anna" because the name comes straight from a form. Vocative turns a first name into the form you address someone with, tells you whether it is a man's or a woman's name, and builds the formal greeting. It covers Polish, Ukrainian, Czech, Serbian and Croatian. The same rules ship for JavaScript and PHP, and a Tolgee plugin does it inside your translations.
 </p>
 
 <p align="center">
@@ -23,15 +23,21 @@
 
 ## Install
 
+The same rules ship as an npm package and a Composer package. Install the one for your stack, not both.
+
+JavaScript or TypeScript (browser, Node, React Native):
+
 ```bash
 npm install @mscode-pl/vocative
 ```
+
+PHP 8.2+ (Laravel or plain PHP):
 
 ```bash
 composer require mscode-pl/vocative
 ```
 
-No dependencies. The Polish data adds about 2.4 kB gzipped to a bundle.
+No dependencies. The Polish data adds about 2.4 kB gzipped to a bundle, each other language about 1 kB.
 
 ## JavaScript
 
@@ -54,6 +60,7 @@ salutation('Jan', { formal: true });   // 'Panie Janie'
 
 - Each language has its own entry point, so a bundle only carries the data for the languages you import.
 - Casing follows the input: `ANNA` gives `ANNO`, `anna` gives `anno`.
+- Account names are cleaned first, so a Google or Apple sign-in name works as it comes: `Kasia9632` and `KasiaDy12653` give `Kasiu`, `ania.k` gives `aniu`. Digits, symbols and a camelCase tail are dropped; when nothing usable is left (`123`), the result is an empty string, so you can fall back to a generic greeting.
 - Unknown names never throw. They go through the rules and come back inflected as well as the rules allow.
 - `gender` returns `null` when a name is common for both sexes. A formal salutation then falls back to the plain vocative instead of guessing "Pan" or "Pani".
 
@@ -61,9 +68,10 @@ The language object is there when the language is chosen at runtime:
 
 ```ts
 import { polish } from '@mscode-pl/vocative/pl';
+import { ukrainian } from '@mscode-pl/vocative/uk';
 import type { Language } from '@mscode-pl/vocative';
 
-const languages: Record<string, Language> = { pl: polish };
+const languages: Record<string, Language> = { pl: polish, uk: ukrainian };
 languages[user.locale]?.vocative(user.firstName) ?? user.firstName;
 ```
 
@@ -76,10 +84,11 @@ Vocative::pl()->vocative('Anna');                   // 'Anno'
 Vocative::pl()->gender('Kuba');                     // 'm'
 Vocative::pl()->salutation('Anna', formal: true);   // 'Pani Anno'
 
+Vocative::uk()->vocative('Олександр');             // 'Олександре'
 Vocative::for($user->locale)->vocative($user->first_name);
 ```
 
-`Vocative::for()` throws an `InvalidArgumentException` for a language without rules, and `Vocative::languages()` lists the ones there are. In a Blade template or a [laravel-react-email](https://github.com/mscode-pl/laravel-react-email) mailable:
+`Vocative::for()` accepts regional codes (`pl-PL`, `sr_Latn`) and throws an `InvalidArgumentException` for a language without rules, and `Vocative::languages()` lists the ones there are. In a Blade template or a [laravel-react-email](https://github.com/mscode-pl/laravel-react-email) mailable:
 
 ```blade
 Cześć {{ \MSCode\Vocative\Vocative::pl()->vocative($user->first_name) }}!
@@ -142,16 +151,31 @@ The 32 names where the rules miss, such as Lew (Lwie) or Wawrzyniec (Wawrzyńcu)
 
 What it does not do:
 
-- Surnames. In practice Poles say "Panie Kowalski", so the surname stays in the nominative.
+- Surnames in Polish. In practice Poles say "Panie Kowalski", so the surname stays in the nominative.
 - Nicknames that are not registered first names. They go through the rules, which handle the common patterns (Kasia, Bartek, Zosia) but can miss rarer ones.
+
+### Other languages
+
+| Language | Example | Formal |
+| --- | --- | --- |
+| Ukrainian | Олександр, Олександре; Марія, Маріє; Наталя, Наталю | Пане / Пані |
+| Czech | Petr, Petře; Zdeněk, Zdeňku; Jana, Jano | Pane / Paní |
+| Serbian | Petar, Petre; Miloš, Milošu; Milica, Milice (Cyrillic and Latin) | Gospodine / Gospođo |
+| Croatian | Ivan, Ivane; Josip, Josipe; Ana, Ana | Gospodine / Gospođo |
+
+These rules are newer than the Polish ones. They are checked against a hand-made list of about 50 common names per language (`tests/fixtures/<code>.json`), not yet against a full dictionary, so rarer names can come out wrong. Ukrainian works on Cyrillic and returns Latin spellings such as `Oleksandr` unchanged, with `null` gender. Serbian answers in the script it was given. Serbian and Croatian leave most female names unchanged, since their vocative there depends on stress that the spelling does not show; only `-ica` takes `-ice`.
 
 ## Languages
 
 | Language | Code | JavaScript | PHP | Tolgee |
 | --- | --- | --- | --- | --- |
 | Polish | `pl` | `@mscode-pl/vocative/pl` | `Vocative::pl()` | yes |
+| Ukrainian | `uk` | `@mscode-pl/vocative/uk` | `Vocative::uk()` | yes |
+| Czech | `cs` | `@mscode-pl/vocative/cs` | `Vocative::cs()` | yes |
+| Serbian | `sr` | `@mscode-pl/vocative/sr` | `Vocative::sr()` | yes |
+| Croatian | `hr` | `@mscode-pl/vocative/hr` | `Vocative::hr()` | yes |
 
-Czech, Ukrainian, Serbian, Croatian, Greek, Lithuanian and Romanian also have a vocative. Each language is a folder of rules and a fixture file of real names, so adding one does not touch the others. [CONTRIBUTING.md](CONTRIBUTING.md) walks through it.
+Greek, Lithuanian and Romanian also have a vocative. Each language is a folder of rules and a fixture file of real names, so adding one does not touch the others. [CONTRIBUTING.md](CONTRIBUTING.md) walks through it.
 
 ## Development
 
