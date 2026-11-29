@@ -1,6 +1,6 @@
 {
   "name": "@mscode-pl/vocative",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Address people by first name in their language: vocative case, gender and salutation. JavaScript and PHP, for Polish, Ukrainian, Czech, Serbian and Croatian.",
   "license": "MIT",
   "author": "MSCode (https://mscode.pl)",
