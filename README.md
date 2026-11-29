@@ -7,7 +7,9 @@
 
 <p align="center">
   <a href="https://www.npmjs.com/package/@mscode-pl/vocative"><img src="https://badges.mscode.pl/npm/v/@mscode-pl/vocative" alt="npm version"></a>
+  <a href="https://www.npmjs.com/package/@mscode-pl/vocative"><img src="https://badges.mscode.pl/npm/dm/@mscode-pl/vocative" alt="npm downloads"></a>
   <a href="https://packagist.org/packages/mscode-pl/vocative"><img src="https://badges.mscode.pl/packagist/v/mscode-pl/vocative" alt="Packagist version"></a>
+  <a href="https://packagist.org/packages/mscode-pl/vocative"><img src="https://badges.mscode.pl/packagist/dt/mscode-pl/vocative" alt="Packagist downloads"></a>
   <a href="https://github.com/mscode-pl/vocative/actions/workflows/ci.yml"><img src="https://badges.mscode.pl/github/actions/mscode-pl/vocative/ci.yml?branch=master&label=tests" alt="Tests"></a>
   <img src="https://badges.mscode.pl/badge/php/8.2_to_8.5/777BB4?icon=php" alt="PHP 8.2 to 8.5">
   <a href="LICENSE"><img src="https://badges.mscode.pl/npm/l/@mscode-pl/vocative" alt="License"></a>
