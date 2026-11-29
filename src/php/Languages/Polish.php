@@ -2,11 +2,10 @@
 
 namespace MSCode\Vocative\Languages;
 
-use MSCode\Vocative\Language;
-use MSCode\Vocative\Words;
+use MSCode\Vocative\BaseLanguage;
 
-// Mirrors src/js/pl/rules.ts and src/js/pl/index.ts; tests/fixtures keeps both in step.
-final class Polish implements Language
+// Mirrors src/js/pl/rules.ts; tests/fixtures keeps both in step.
+final class Polish extends BaseLanguage
 {
     private const SOFTEN = ['si' => 'ś', 'zi' => 'ź', 'ci' => 'ć', 'ni' => 'ń', 'dzi' => 'dź'];
 
@@ -17,54 +16,29 @@ final class Polish implements Language
         return 'pl';
     }
 
-    public function gender(string $name): ?string
+    protected function vocatives(): array
     {
-        $word = Words::first($name);
-
-        return $word === null ? null : $this->lookupGender($word);
+        return PolishData::VOCATIVE;
     }
 
-    public function vocative(string $name): string
+    protected function genders(): array
     {
-        $first = Words::first($name);
-        if ($first === null) {
-            return $name;
-        }
-        $resolved = $this->lookupGender($first);
-
-        return Words::map($name, function (string $word) use ($resolved): string {
-            // Initials ("Jan K.") stay as they are.
-            if (mb_strlen($word) === 1) {
-                return $word;
-            }
-            $key = mb_strtolower($word);
-            $form = array_key_exists($key, PolishData::VOCATIVE)
-                ? PolishData::VOCATIVE[$key]
-                : self::ruleVocative($key, $resolved ?? self::ruleGender($key));
-
-            return Words::restoreCase($word, $form);
-        });
+        return PolishData::GENDER;
     }
 
-    public function salutation(string $name, bool $formal = false): string
+    protected function guessGender(string $word): ?string
     {
-        $form = $this->vocative(trim($name));
-        if (! $formal) {
-            return $form;
-        }
-
-        return match ($this->gender($name)) {
-            'f' => "Pani {$form}",
-            'm' => "Panie {$form}",
-            default => $form,
-        };
+        return self::ruleGender($word);
     }
 
-    private function lookupGender(string $word): ?string
+    protected function inflect(string $word, ?string $gender): string
     {
-        $key = mb_strtolower($word);
+        return self::ruleVocative($word, $gender ?? self::ruleGender($word));
+    }
 
-        return array_key_exists($key, PolishData::GENDER) ? PolishData::GENDER[$key] : self::ruleGender($key);
+    protected function title(string $gender, string $name): string
+    {
+        return $gender === 'f' ? 'Pani' : 'Panie';
     }
 
     public static function ruleGender(string $name): string

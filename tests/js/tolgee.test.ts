@@ -47,9 +47,9 @@ describe('Tolgee plugin', () => {
     expect(tolgee.t('hello', { name: 'Anna' })).toBe('Hi Anna!');
   });
 
-  it('keeps apostrophes and braces in names literal', async () => {
+  it('keeps apostrophes literal and drops braces without breaking ICU', async () => {
     const tolgee = await setup('pl');
     expect(tolgee.t('hello', { name: "O'Brian" })).toBe("Cześć O'Brianie!");
-    expect(tolgee.t('hello', { name: 'Jan {1}' })).toBe('Cześć Janie {1}!');
+    expect(tolgee.t('hello', { name: 'Jan {1}' })).toBe('Cześć Janie!');
   });
 });
