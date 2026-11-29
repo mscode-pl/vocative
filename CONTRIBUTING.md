@@ -34,3 +34,10 @@ vendor/bin/pest
 ```
 
 Both test suites must pass. The JavaScript and PHP results have to match exactly.
+
+## Releasing
+
+1. Bump `version` in `package.json` and commit it as `🔖 chore(release): x.y.z`.
+2. Push a signed tag: `git tag -s vx.y.z -m vx.y.z && git push origin master vx.y.z`.
+
+The tag starts `.github/workflows/release.yml`, which checks the tag against `package.json`, runs the tests, publishes to npm with provenance and creates the GitHub release. Packagist picks up the tag by itself. To publish a tag that already exists, run the workflow by hand with that tag.
